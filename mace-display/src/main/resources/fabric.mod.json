@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "macedisplay",
+  "version": "${version}",
+  "name": "Mace Display",
+  "description": "Shows how far you have fallen for mace smash attacks and whether the hit will pop the opponent's totem. Also shows your elytra pitch while gliding.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.macedisplay.MaceDisplay"],
+    "modmenu": ["com.example.macedisplay.ModMenuIntegration"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "cloth-config": "*"
+  },
+  "recommends": { "modmenu": "*" }
+}
